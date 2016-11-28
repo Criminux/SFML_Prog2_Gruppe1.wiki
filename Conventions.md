@@ -7,6 +7,9 @@
 * Brackets in the next line:
 
 `public void Draw()`
+
 `{`
+
 `    ProjectRenderWindow...`
+
 `}`
