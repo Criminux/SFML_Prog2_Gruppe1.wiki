@@ -6,10 +6,7 @@
 # Structure
 * Brackets in the next line:
 
-`public void Draw()
-
-{
-
-    ProjectRenderWindow...
-
-}`
+`public void Draw()`
+`{`
+`    ProjectRenderWindow...`
+`}`
