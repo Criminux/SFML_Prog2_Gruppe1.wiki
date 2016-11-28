@@ -1,3 +1,4 @@
-Fields:
-Methods:
-...
+* Fields: camelCase
+* Constant Fields: PascalCase
+* Methods: PascalCase
+
